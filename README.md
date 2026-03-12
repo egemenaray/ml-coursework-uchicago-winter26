@@ -1,7 +1,7 @@
 # Introduction to Machine Learning (2026 Winter)
 
 - **Name:** Egemen Aray
-- **Email:** egemenaray@uchicago.edu
+- **Email:** earay@uchicago.edu
 
 ---
 
