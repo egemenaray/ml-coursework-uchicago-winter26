@@ -25,7 +25,7 @@ All raw data files are in [`data/`](data/).
 
 ## Approach
 
-Instead of tracking a single policy dimension (insufficient sample size), I pool five policy domains across all possible wave pairs into a single long-format dataset (~1,500 observations after merging):
+Instead of tracking a single policy dimension due to insufficient sample size, I pool five policy domains across all possible wave pairs into a single long-format dataset (~1,900 observations after merging):
 
 - **Immigration** (`immigrate_policy`): 0 = liberal, 10 = restrictive
 - **Redistribution** (`redistribution`): 0 = pro-redistribution, 10 = anti
@@ -39,8 +39,8 @@ Far-right parties are identified using a `left_right > 8.0` threshold (ParlGov 0
 
 ## Models
 
-- **Random Forest Classifier** (primary)
-- **Logistic Regression** (baseline)
+- **Random Forest Classifier** 
+- **Logistic Regression**
 
 Both models are tuned via `GridSearchCV`. Target variable is a three-class outcome: shift right, shift left, or no significant shift.
 
