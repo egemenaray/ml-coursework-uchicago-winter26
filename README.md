@@ -28,5 +28,7 @@ This repo contains my coursework and final project for MACS 33002 (Introduction 
 Using the Chapel Hill Expert Survey (CHES) and ParlGov electoral data, I apply Random Forest and Logistic Regression models to predict whether and in which direction mainstream European parties shift their policy positions when far-right parties gain electoral ground. See [`Project/`](Project/) for details.
 
 ## Project Presentation
+
 Slides: https://docs.google.com/presentation/d/129LVwGRpq1UqiUEyEjACNqn9yvZ8UxAD67YKOyGD3HY/edit?usp=sharing 
+
 Video presentation: https://drive.google.com/file/d/1_vXanH9KsVpCx5A4AQZqZKPrneJz8Mg5/view?usp=sharing
