@@ -31,4 +31,4 @@ Using the Chapel Hill Expert Survey (CHES) and ParlGov electoral data, I apply R
 
 Slides: https://docs.google.com/presentation/d/129LVwGRpq1UqiUEyEjACNqn9yvZ8UxAD67YKOyGD3HY/edit?usp=sharing 
 
-Video presentation: https://drive.google.com/file/d/1_vXanH9KsVpCx5A4AQZqZKPrneJz8Mg5/view?usp=sharing
+Video presentation: https://drive.google.com/file/d/1MeFiXqYkUMH2DMcfzre0njlnEtrc57kr/view?usp=sharing
