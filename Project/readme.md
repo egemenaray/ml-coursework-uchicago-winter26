@@ -53,3 +53,10 @@ Both models are tuned via `GridSearchCV`. Target variable is a three-class outco
 | [`Final Project Notebook.ipynb`](Final%20Project%20Notebook.ipynb) | Full analysis: data prep, feature engineering, modeling, evaluation |
 | [`Check In/Project Check In 2.ipynb`](Check%20In/Project%20Check%20In%202.ipynb) | Mid-project check-in 2 |
 | [`Check In/Final Project Check In 3.ipynb`](Check%20In/Final%20Project%20Check%20In%203.ipynb) | Mid-project check-in 3 |
+
+---
+
+## Presentation
+
+- **Slides:** [Google Slides](https://docs.google.com/presentation/d/129LVwGRpq1UqiUEyEjACNqn9yvZ8UxAD67YKOyGD3HY/edit?usp=sharing)
+- **Video Presentation:** [Google Drive](https://drive.google.com/file/d/1_vXanH9KsVpCx5A4AQZqZKPrneJz8Mg5/view?usp=sharing)
